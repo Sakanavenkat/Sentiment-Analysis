@@ -1,0 +1,7 @@
+transformers
+torch
+textblob
+flask
+scikit-learn
+pandas
+datasets
